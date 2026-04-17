@@ -1,0 +1,4 @@
+interface:
+  display_name: "VPS Network Diagnostics"
+  short_description: "Test VPS quality and troubleshoot proxy-node network faults"
+  default_prompt: "Assess this VPS for network quality, routing, unlock status, and likely root causes of slowness or proxy instability."

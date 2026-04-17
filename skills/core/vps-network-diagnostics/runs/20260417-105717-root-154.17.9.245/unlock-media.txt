@@ -1,0 +1,472 @@
+TERM environment variable not set.
+[35m脚本适配 OS: Ubuntu 16+, Debian 10+, RHEL 7+, Arch Linux, Alpine Linux, FreeBSD, MacOS 10.13+, Android (Termux), iOS (iSH), Windows (MinGW/Cygwin), OpenWRT 23+ 等。[0m
+
+ [流媒体平台及游戏区域限制测试]
+
+[32m项目地址[0m [33mhttps://github.com/lmc999/RegionRestrictionCheck [0m
+[32mBUG 反馈或使用交流可加 TG 群组[0m [33mhttps://t.me/gameaccelerate [0m
+
+ ** 测试时间: Fri Apr 17 02:57:34 UTC 2026
+ ** 版本: 1.0.1
+
+[34m请选择检测项目，直接按回车将进行全区域检测[0m
+[36m输入数字  [1]: [ 跨国平台+台湾平台 ]检测[0m
+[36m输入数字  [2]: [ 跨国平台+香港平台 ]检测[0m
+[36m输入数字  [3]: [ 跨国平台+日本平台 ]检测[0m
+[36m输入数字  [4]: [ 跨国平台+北美平台 ]检测[0m
+[36m输入数字  [5]: [ 跨国平台+南美平台 ]检测[0m
+[36m输入数字  [6]: [ 跨国平台+欧洲平台 ]检测[0m
+[36m输入数字  [7]: [跨国平台+大洋洲平台]检测[0m
+[36m输入数字  [8]: [ 跨国平台+韩国平台 ]检测[0m
+[36m输入数字  [9]: [跨国平台+东南亚平台]检测[0m
+[36m输入数字 [10]: [ 跨国平台+印度平台 ]检测[0m
+[36m输入数字 [11]: [ 跨国平台+非洲平台 ]检测[0m
+[36m输入数字  [0]: [   只进行跨国平台  ]检测[0m
+[36m输入数字 [88]: [   Instagram音乐   ]检测[0m
+[36m输入数字 [99]: [   体育直播平台    ]检测[0m
+[36m输入数字 [66]: [     全部平台      ]检测[0m
+[35m输入数字 [69]: [   广告推广投放    ]咨询[0m
+ [流媒体平台及游戏区域限制测试]
+
+[32m项目地址[0m [33mhttps://github.com/lmc999/RegionRestrictionCheck [0m
+[32mBUG 反馈或使用交流可加 TG 群组[0m [33mhttps://t.me/gameaccelerate [0m
+
+TERM environment variable not set.
+ ** 测试时间: Fri Apr 17 02:57:34 UTC 2026
+ ** 版本: 1.0.1
+
+
+ [36m** 正在测试 IPv4 解锁情况[0m
+--------------------------------
+ [36m** 您的网络为: DMIT (154.17.*.*)[0m
+
+
+============[ Multination ]============
+ Dazn:					[32mYes (Region: US)[0m
+ Disney+:				[32mYes (Region: US)[0m
+ Netflix:				[32mYes (Region: US)[0m
+ YouTube Premium:			[32mYes (Region: US)[0m
+ Amazon Prime Video:			[32mYes (Region: US)[0m
+ TVBAnywhere+:				[32mYes[0m
+ Spotify Registration:			[31mNo[0m
+ OneTrust Region:			[32mUS [California][0m
+ iQyi Oversea Region:			[32mUS[0m
+ Bing Region:				[33mUS (Risky)[0m
+ Apple Region:				[32mUS[0m
+ YouTube CDN:				[32mLos Angeles, CA[0m
+ Netflix Preferred CDN:			[32mLos Angeles, CA[0m
+ ChatGPT:				[32mYes[0m
+ Google Gemini:				[31mNo[0m
+ Claude:				[32mYes[0m
+ Wikipedia Editability:			[31mNo[0m
+ Google Play Store:			[32mUnited States [0m
+ Google Search CAPTCHA Free:		[32mYes[0m
+ Steam Currency:			[32mUSD[0m
+[33m ---Forum---[0m
+ Reddit:				[32mYes[0m
+[33m ---Game---[0m
+ SD Gundam G Generation Eternal:	[32mYes[0m
+=======================================
+==============[ Taiwan ]===============
+ KKTV:					[31mNo[0m
+ LiTV:					[31mFailed (Error: PAGE ERROR)[0m
+ MyVideo:				[31mNo[0m
+ 4GTV.TV:				[31mNo[0m
+ LineTV.TW:				[31mFailed (Error: Country Code Not Found)[0m
+ Hami Video:				[31mNo[0m
+ CatchPlay+:				[31mNo[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ Bahamut Anime:				[31mNo[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ Bilibili Taiwan Only:			[31mNo[0m
+=======================================
+=============[ Hong Kong ]=============
+ Now E:					[31mFailed (Error: )[0m
+ Viu.com:				[31mNo[0m
+ Viu.TV:				[31mNo[0m
+ MyTVSuper:				[31mNo[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ BiliBili Hongkong/Macau/Taiwan:	[31mNo[0m
+ Bahamut Anime:				[31mNo[0m
+=======================================
+===============[ Japan ]===============
+ DMM:					[32mYes[0m
+ DMM TV:				[31mNo[0m
+ Abema.TV:				[31mNo[0m
+ Niconico:				[31mFailed (Error: PAGE ERROR)[0m
+ Telasa:				[31mNo[0m
+ U-NEXT:				[31mFailed (Error: )[0m
+ Hulu Japan:				[31mNo[0m
+ TVer:					[31mFailed (Error: PAGE ERROR)[0m
+ Lemino:				[31mNo[0m
+ AnimeFesta:				[31mNo[0m
+ WOWOW:					[31mFailed (Error: PAGE ERROR 1)[0m
+ VideoMarket:				[32mYes[0m
+ D Anime Store:				[31mNo[0m
+ FOD(Fuji TV):				[31mNo[0m
+ Radiko:				[31mNo[0m
+ Karaoke@DAM:				[31mNo[0m
+ J:com On Demand:			[31mNo[0m
+ WATCHA:				[31mNo[0m
+ Rakuten TV JP:				[31mNo[0m
+[33m ---Game---[0m
+ Kancolle Japan:			[31mFailed (Network Connection)[0m
+ Pretty Derby Japan:			[31mFailed (Network Connection)[0m
+ Konosuba Fantastic Days:		[31mFailed (Network Connection)[0m
+ Princess Connect Re:Dive Japan:	[32mYes[0m
+ Project Sekai: Colorful Stage:		[32mYes[0m
+[33m ---Music---[0m
+ Mora:					[31mNo[0m
+ music.jp:				[31mNo[0m
+[33m ---Forum---[0m
+ EroGameSpace:				[31mFailed (Network Connection)[0m
+=======================================
+===========[ North America ]===========
+ Paramount+:				[32mYes (Region: US)[0m
+ Discovery+:				[32mYes (Region: US)[0m
+ Acorn TV:				[32mYes[0m
+ BritBox:				[32mYes[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ NBA TV:				[32mYes[0m
+ TLC GO:				[32mYes (Region: US)[0m
+ Shudder:				[32mYes[0m
+ Fubo TV:				[32mYes (Region:US)[0m
+ Tubi TV:				[32mYes[0m
+ Pluto TV:				[32mYes[0m
+ KOCOWA:				[32mYes[0m
+ AMC+:					[32mYes (Region: USA)[0m
+ MathsSpot Roblox:			[31mFailed (Error: PAGE ERROR)[0m
+[33m ---US---[0m
+ FOX:					[32mYes[0m
+ Hulu:					[32mYes[0m
+ NFL+:					[32mYes[0m
+ ESPN+:[36m[Sponsored by Jam][0m		[32mYes[0m
+ MGM+:					[31mNo[0m
+ Starz:					[31mFailed (Error: PAGE ERROR)[0m
+ Philo:					[32mYes[0m
+ FXNOW:					[32mYes[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ Crackle:				[31mFailed (Network Connection)[0m
+ CW TV:					[32mYes[0m
+ A&E TV:				[32mYes[0m
+ NBC TV:				[32mYes[0m
+ Sling TV:				[32mYes[0m
+ encoreTVB:				[32mYes[0m
+ Peacock TV:				[32mYes[0m
+ Popcornflix:				[31mFailed (Network Connection)[0m
+ Crunchyroll:				[32mYes[0m
+ Directv Stream:			[32mYes[0m
+ Meta AI:				[31mFailed (Error: PAGE ERROR)[0m
+[33m ---CA---[0m
+ HotStar:				[33mNo (Discontinued in the US)[0m
+ CBC Gem:				[31mNo[0m
+ Crave:					[31mNo[0m
+=======================================
+===========[ South America ]===========
+ HBO Max:				[32mYes (Region: US)[0m
+ DirecTV Go:				[32mYes (Region: CO)[0m
+ Paramount+:				[32mYes (Region: US)[0m
+=======================================
+===============[ Europe ]==============
+ Paramount+:				[32mYes (Region: US)[0m
+ Discovery+:				[32mYes (Region: US)[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ SkyShowTime:				[31mNo[0m
+ BritBox:				[32mYes[0m
+ Rakuten TV:				[31mNo[0m
+ Megogo TV:				[32mYes[0m
+ Setanta Sports:			[31mNo[0m
+ MathsSpot Roblox:			[31mFailed (Error: PAGE ERROR)[0m
+[33m ---GB---[0m
+ HotStar:				[33mNo (Discontinued in the US)[0m
+ Sky Go:				[31mFailed (Error: Unknown)[0m
+ ITV Hub:				[31mFailed (Error: PAGE ERROR)[0m
+ Channel 4:				[31mNo[0m
+ Channel 5:				[32mYes[0m
+ BBC iPLAYER:				[31mNo[0m
+ Acorn TV:				[32mYes[0m
+ Shudder:				[32mYes[0m
+[33m ---FR---[0m
+ Canal+:				[31mFailed (Error: 403)[0m
+ Molotov:				[31mNo[0m
+[33m ---DE---[0m
+ Joyn:					[31mNo[0m
+ SKY DE:				[31mNo[0m
+ ZDF: 					[31mNo[0m
+[33m ---NL---[0m
+ NLZIET:				[31mFailed (Error: PAGE ERROR)[0m
+ videoland:				[31mNo[0m
+ NPO Start Plus:			[31mFailed (Error: 401)[0m
+[33m ---ES---[0m
+ Movistar+:				[31mNo[0m
+[33m ---IT---[0m
+ Rai Play:				[31mNo[0m
+[33m ---CH---[0m
+ SKY CH:				[31mNo[0m
+[33m ---RU---[0m
+ Amediateka:				[31mNo[0m
+=======================================
+==============[ Oceania ]==============
+ NBA TV:				[32mYes[0m
+ Acorn TV:				[32mYes[0m
+ BritBox:				[32mYes[0m
+ Paramount+:				[32mYes (Region: US)[0m
+ AMC+:					[32mYes (Region: USA)[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+[33m ---AU---[0m
+ Binge:					[32mYes[0m
+ Docplay:				[32mYes[0m
+ 7plus:					[31mNo[0m
+ ABC iView:				[31mNo[0m
+ Channel 9:				[31mNo[0m
+ Channel 10:				[31mNo[0m
+ Optus Sports:				[32mYes[0m
+ SBS on Demand:				[31mNo[0m
+ Kayo Sports:				[32mYes[0m
+[33m ---NZ---[0m
+ Neon TV:				[31mNo[0m
+ SkyGo NZ:				[31mNo[0m
+ ThreeNow:				[31mNo[0m
+ Maori TV:				[31mFailed (Error: PAGE ERROR)[0m
+=======================================
+==============[ Korean ]===============
+ Wavve:					[32mYes[0m
+ Tving:					[31mNo[0m
+ WATCHA:				[31mNo[0m
+ Coupang Play:				[31mNo[0m
+ Naver TV:				[31mNo[0m
+ SPOTV NOW:				[32mYes[0m
+ Afreeca TV:				[32mYes[0m
+ KBS Domestic:				[31mNo[0m
+=======================================
+
+ [36m** 正在测试 IPv6 解锁情况[0m
+--------------------------------
+ [36m** 您的网络为: DMIT (2605:52c0:2:*:*)[0m
+
+
+============[ Multination ]============
+ Dazn:					[31mIPv6 Is Not Currently Supported[0m
+ Disney+:				[31mIPv6 Is Not Currently Supported[0m
+ Netflix:				[32mYes (Region: US)[0m
+ YouTube Premium:			[32mYes (Region: US)[0m
+ Amazon Prime Video:			[31mIPv6 Is Not Currently Supported[0m
+ TVBAnywhere+:				[31mIPv6 Is Not Currently Supported[0m
+ Spotify Registration:			[31mNo[0m
+ OneTrust Region:			[32mUS [California][0m
+ iQyi Oversea Region:			[31mIPv6 Is Not Currently Supported[0m
+ Bing Region:				[33mUS (Risky)[0m
+ Apple Region:				[32mUS[0m
+ YouTube CDN:				[32mLos Angeles, CA[0m
+ Netflix Preferred CDN:			[32mLos Angeles, CA[0m
+ ChatGPT:				[31mFailed (Network Connection)[0m
+ Google Gemini:				[31mNo[0m
+ Claude:				[32mYes[0m
+ Wikipedia Editability:			[31mNo[0m
+ Google Play Store:			[32mUnited States [0m
+ Google Search CAPTCHA Free:		[32mYes[0m
+ Steam Currency:			[31mIPv6 Is Not Currently Supported[0m
+[33m ---Forum---[0m
+ Reddit:				[31mIPv6 Is Not Currently Supported[0m
+[33m ---Game---[0m
+ SD Gundam G Generation Eternal:	[31mFailed (Network Connection)[0m
+=======================================
+==============[ Taiwan ]===============
+ KKTV:					[31mIPv6 Is Not Currently Supported[0m
+ LiTV:					[31mIPv6 Is Not Currently Supported[0m
+ MyVideo:				[31mIPv6 Is Not Currently Supported[0m
+ 4GTV.TV:				[31mIPv6 Is Not Currently Supported[0m
+ LineTV.TW:				[31mIPv6 Is Not Currently Supported[0m
+ Hami Video:				[31mIPv6 Is Not Currently Supported[0m
+ CatchPlay+:				[31mIPv6 Is Not Currently Supported[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ Bahamut Anime:				[31mIPv6 Is Not Currently Supported[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ Bilibili Taiwan Only:			[31mIPv6 Is Not Currently Supported[0m
+=======================================
+=============[ Hong Kong ]=============
+ Now E:					[31mIPv6 Is Not Currently Supported[0m
+ Viu.com:				[31mIPv6 Is Not Currently Supported[0m
+ Viu.TV:				[31mIPv6 Is Not Currently Supported[0m
+ MyTVSuper:				[31mIPv6 Is Not Currently Supported[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ BiliBili Hongkong/Macau/Taiwan:	[31mIPv6 Is Not Currently Supported[0m
+ Bahamut Anime:				[31mIPv6 Is Not Currently Supported[0m
+=======================================
+===============[ Japan ]===============
+ DMM:					[31mIPv6 Is Not Currently Supported[0m
+ DMM TV:				[31mIPv6 Is Not Currently Supported[0m
+ Abema.TV:				[31mIPv6 Is Not Currently Supported[0m
+ Niconico:				[31mIPv6 Is Not Currently Supported[0m
+ Telasa:				[31mNo[0m
+ U-NEXT:				[31mFailed (Error: )[0m
+ Hulu Japan:				[31mIPv6 Is Not Currently Supported[0m
+ TVer:					[31mIPv6 Is Not Currently Supported[0m
+ Lemino:				[31mNo[0m
+ AnimeFesta:				[31mFailed (Network Connection)[0m
+ WOWOW:					[31mIPv6 Is Not Currently Supported[0m
+ VideoMarket:				[31mIPv6 Is Not Currently Supported[0m
+ D Anime Store:				[31mIPv6 Is Not Currently Supported[0m
+ FOD(Fuji TV):				[31mIPv6 Is Not Currently Supported[0m
+ Radiko:				[31mIPv6 Is Not Currently Supported[0m
+ Karaoke@DAM:				[31mIPv6 Is Not Currently Supported[0m
+ J:com On Demand:			[31mNo[0m
+ WATCHA:				[31mIPv6 Is Not Currently Supported[0m
+ Rakuten TV JP:				[31mIPv6 Is Not Currently Supported[0m
+[33m ---Game---[0m
+ Kancolle Japan:			[31mIPv6 Is Not Currently Supported[0m
+ Pretty Derby Japan:			[31mFailed (Network Connection)[0m
+ Konosuba Fantastic Days:		[31mIPv6 Is Not Currently Supported[0m
+ Princess Connect Re:Dive Japan:	[31mIPv6 Is Not Currently Supported[0m
+ Project Sekai: Colorful Stage:		[31mIPv6 Is Not Currently Supported[0m
+[33m ---Music---[0m
+ Mora:					[31mIPv6 Is Not Currently Supported[0m
+ music.jp:				[31mIPv6 Is Not Currently Supported[0m
+[33m ---Forum---[0m
+ EroGameSpace:				[31mIPv6 Is Not Currently Supported[0m
+=======================================
+===========[ North America ]===========
+ Paramount+:				[32mYes (Region: US)[0m
+ Discovery+:				[31mIPv6 Is Not Currently Supported[0m
+ Acorn TV:				[31mIPv6 Is Not Currently Supported[0m
+ BritBox:				[32mYes[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ NBA TV:				[32mYes[0m
+ TLC GO:				[31mIPv6 Is Not Currently Supported[0m
+ Shudder:				[32mYes[0m
+ Fubo TV:				[31mIPv6 Is Not Currently Supported[0m
+ Tubi TV:				[32mYes[0m
+ Pluto TV:				[31mIPv6 Is Not Currently Supported[0m
+ KOCOWA:				[31mIPv6 Is Not Currently Supported[0m
+ AMC+:					[32mYes (Region: USA)[0m
+ MathsSpot Roblox:			[31mIPv6 Is Not Currently Supported[0m
+[33m ---US---[0m
+ FOX:					[32mYes[0m
+ Hulu:					[31mNo[0m
+ NFL+:					[31mIPv6 Is Not Currently Supported[0m
+ ESPN+:[36m[Sponsored by Jam][0m		[31mNo[0m
+ MGM+:					[31mIPv6 Is Not Currently Supported[0m
+ Starz:					[31mIPv6 Is Not Currently Supported[0m
+ Philo:					[31mIPv6 Is Not Currently Supported[0m
+ FXNOW:					[31mIPv6 Is Not Currently Supported[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ Crackle:				[31mFailed (Network Connection)[0m
+ CW TV:					[32mYes[0m
+ A&E TV:				[31mIPv6 Is Not Currently Supported[0m
+ NBC TV:				[32mYes[0m
+ Sling TV:				[31mFailed (Network Connection)[0m
+ encoreTVB:				[31mIPv6 Is Not Currently Supported[0m
+ Peacock TV:				[32mYes[0m
+ Popcornflix:				[31mIPv6 Is Not Currently Supported[0m
+ Crunchyroll:				[31mIPv6 Is Not Currently Supported[0m
+ Directv Stream:			[32mYes[0m
+ Meta AI:				[31mFailed (Error: PAGE ERROR)[0m
+[33m ---CA---[0m
+ HotStar:				[33mNo (Discontinued in the US)[0m
+ CBC Gem:				[31mIPv6 Is Not Currently Supported[0m
+ Crave:					[31mIPv6 Is Not Currently Supported[0m
+=======================================
+===========[ South America ]===========
+ HBO Max:				[32mYes (Region: US)[0m
+ DirecTV Go:				[31mIPv6 Is Not Currently Supported[0m
+ Paramount+:				[32mYes (Region: US)[0m
+=======================================
+===============[ Europe ]==============
+ Paramount+:				[32mYes (Region: US)[0m
+ Discovery+:				[31mIPv6 Is Not Currently Supported[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+ HBO Max:				[32mYes (Region: US)[0m
+ SkyShowTime:				[31mNo[0m
+ BritBox:				[32mYes[0m
+ Rakuten TV:				[31mIPv6 Is Not Currently Supported[0m
+ Megogo TV:				[31mIPv6 Is Not Currently Supported[0m
+ Setanta Sports:			[31mIPv6 Is Not Currently Supported[0m
+ MathsSpot Roblox:			[31mIPv6 Is Not Currently Supported[0m
+[33m ---GB---[0m
+ HotStar:				[33mNo (Discontinued in the US)[0m
+ Sky Go:				[31mIPv6 Is Not Currently Supported[0m
+ ITV Hub:				[31mIPv6 Is Not Currently Supported[0m
+ Channel 4:				[31mIPv6 Is Not Currently Supported[0m
+ Channel 5:				[31mIPv6 Is Not Currently Supported[0m
+ BBC iPLAYER:				[31mIPv6 Is Not Currently Supported[0m
+ Acorn TV:				[31mIPv6 Is Not Currently Supported[0m
+ Shudder:				[32mYes[0m
+[33m ---FR---[0m
+ Canal+:				[31mIPv6 Is Not Currently Supported[0m
+ Molotov:				[31mNo[0m
+[33m ---DE---[0m
+ Joyn:					[31mIPv6 Is Not Currently Supported[0m
+ SKY DE:				[31mIPv6 Is Not Currently Supported[0m
+ ZDF: 					[31mIPv6 Is Not Currently Supported[0m
+[33m ---NL---[0m
+ NLZIET:				[31mIPv6 Is Not Currently Supported[0m
+ videoland:				[31mNo[0m
+ NPO Start Plus:			[31mFailed (Network Connection)[0m
+[33m ---ES---[0m
+ Movistar+:				[31mIPv6 Is Not Currently Supported[0m
+[33m ---IT---[0m
+ Rai Play:				[31mIPv6 Is Not Currently Supported[0m
+[33m ---CH---[0m
+ SKY CH:				[31mFailed (Error: 301)[0m
+[33m ---RU---[0m
+ Amediateka:				[31mIPv6 Is Not Currently Supported[0m
+=======================================
+==============[ Oceania ]==============
+ NBA TV:				[32mYes[0m
+ Acorn TV:				[31mIPv6 Is Not Currently Supported[0m
+ BritBox:				[32mYes[0m
+ Paramount+:				[32mYes (Region: US)[0m
+ AMC+:					[32mYes (Region: USA)[0m
+ SonyLiv:				[31mNo (Content not found)[0m
+[33m ---AU---[0m
+ Binge:					[31mFailed (Error: 302)[0m
+ Docplay:				[31mIPv6 Is Not Currently Supported[0m
+ 7plus:					[31mIPv6 Is Not Currently Supported[0m
+ ABC iView:				[31mIPv6 Is Not Currently Supported[0m
+ Channel 9:				[31mNo[0m
+ Channel 10:				[31mIPv6 Is Not Currently Supported[0m
+ Optus Sports:				[32mYes[0m
+ SBS on Demand:				[31mIPv6 Is Not Currently Supported[0m
+ Kayo Sports:				[32mYes[0m
+[33m ---NZ---[0m
+ Neon TV:				[31mIPv6 Is Not Currently Supported[0m
+ SkyGo NZ:				[31mIPv6 Is Not Currently Supported[0m
+ ThreeNow:				[31mIPv6 Is Not Currently Supported[0m
+ Maori TV:				[31mIPv6 Is Not Currently Supported[0m
+=======================================
+==============[ Korean ]===============
+ Wavve:					[31mIPv6 Is Not Currently Supported[0m
+ Tving:					[31mIPv6 Is Not Currently Supported[0m
+ WATCHA:				[31mIPv6 Is Not Currently Supported[0m
+ Coupang Play:				[31mIPv6 Is Not Currently Supported[0m
+ Naver TV:				[31mIPv6 Is Not Currently Supported[0m
+ SPOTV NOW:				[31mIPv6 Is Not Currently Supported[0m
+ Afreeca TV:				[31mIPv6 Is Not Currently Supported[0m
+ KBS Domestic:				[31mIPv6 Is Not Currently Supported[0m
+=======================================
+[32m本次测试已结束，感谢使用此脚本[0m
+
+[33m检测脚本当天运行次数: ; 共计运行次数: [0m
+
+[36m【推广壹】[0m
+================================================
+[33m双ISP原生住宅IP，原生全解锁流媒体，美国/日本/新加坡/台湾/香港/英国[0m
+
+[37m了解详情，请访问网站[0m
+
+[36mhttps://lisahost.com[0m
+
+[37m或TG频道 [0m
+
+[32mhttps://t.me/lisahost_chat [0m
+================================================
+
+[94m====================【推广贰】====================[0m
+ [92m★ Instagram音乐解锁 ★[0m
+  [38;5;208m价格低至 USD1.0/月[0m
+  [93m👉 网站: https://ig-music.store[0m
+  [95m📢 了解详情请关注频道: https://t.me/LMT_Unblock[0m
+[94m================================================[0m

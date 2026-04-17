@@ -1,7 +1,7 @@
 # Personal Skills Manifest
 
-**Last Updated**: 2026-03-06  
-**Total Skills**: 6
+**Last Updated**: 2026-04-17  
+**Total Skills**: 15
 
 ## Core Skills
 
@@ -18,6 +18,13 @@
 - **Role**: 智能浏览器自动化
 - **Dependencies**: agent-browser, OpenClaw native browser
 - **Notes**: 自动路由到最优浏览器实现
+
+### vps-network-diagnostics
+- **Path**: `skills/core/vps-network-diagnostics/`
+- **Status**: `active`
+- **Role**: VPS 网络测试与代理节点故障排查
+- **Dependencies**: curl, iproute2, ping, systemctl, nexttrace/yabs/check.unlock.media（按需）
+- **Notes**: 优先做轻量基线采集，再按症状选择路由、解锁、吞吐或协议层测试
 
 ## Content Skills
 

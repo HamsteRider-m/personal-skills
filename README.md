@@ -54,6 +54,7 @@ npx skills update HamsteRider-m/personal-skills
 ### Core
 - **deep-learning**: NotebookLM-centered orchestrator
 - **browser-plus**: 智能浏览器自动化
+- **vps-network-diagnostics**: VPS 网络测试与故障排查
 
 ### Content
 - **content-bridge**: 通用内容摄取路由层
